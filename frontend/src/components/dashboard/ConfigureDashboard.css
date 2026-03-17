@@ -1,0 +1,225 @@
+.configure-dashboard {
+  min-height: 100vh;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.config-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 32px;
+  background: #fff;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.config-header h1 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.config-header p {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+}
+.back-btn:hover {
+  background: var(--color-bg);
+}
+
+/* Layout */
+.config-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.config-sidebar {
+  width: 220px;
+  min-width: 220px;
+  background: #fff;
+  border-right: 1px solid var(--color-border-light);
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.sidebar-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+.sidebar-hint {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-bottom: 16px;
+}
+
+/* Canvas */
+.config-canvas {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  background: var(--color-bg);
+}
+
+.canvas-empty,
+.canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+  min-height: 600px;
+}
+
+.grid-placeholder {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+  width: 100%;
+}
+
+.grid-cell {
+  background: #e8e8e8;
+  border-radius: 2px;
+  min-height: 48px;
+  opacity: 0.5;
+}
+
+/* Canvas Widget */
+.canvas-widget {
+  background: #fff;
+  border: 2px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  min-height: 100px;
+  overflow: hidden;
+}
+
+.canvas-widget:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.canvas-widget.selected {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(84, 189, 149, 0.15);
+}
+
+.widget-actions {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 10;
+}
+
+.canvas-widget:hover .widget-actions {
+  opacity: 1;
+}
+
+.widget-action-btn {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 4px 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: var(--color-text-secondary);
+  transition: all 0.15s ease;
+}
+
+.widget-action-btn:hover {
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+.widget-action-btn.danger:hover {
+  background: #fff1f0;
+  color: var(--color-error);
+  border-color: var(--color-error);
+}
+
+/* Live preview content */
+.widget-preview-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.widget-preview-content .kpi-card {
+  border: none;
+  padding: 8px 0;
+}
+
+.widget-preview-content h3 {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--color-text-primary);
+}
+
+.widget-preview-content .recharts-responsive-container {
+  min-height: 0;
+}
+
+.widget-preview-content .data-table {
+  font-size: 11px;
+}
+
+.widget-preview-content .data-table th,
+.widget-preview-content .data-table td {
+  padding: 6px 8px;
+}
+
+.widget-preview-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.widget-type-tag {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.widget-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+/* Footer */
+.config-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 32px;
+  background: #fff;
+  border-top: 1px solid var(--color-border-light);
+}
